@@ -1,28 +1,26 @@
-<!-- PROFILE HEADER -->
-
 <div align="center">
 
 # SANSKAR SOLANKI
 
 ### FULL STACK DEVELOPER | AI/ML ENTHUSIAST
 
-**Building digital products with code, creativity and technology.**
+Building digital products with code, creativity and technology.
 
 <br/>
 
 <a href="https://github.com/Sanskar9081">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://ai-discover-nu.vercel.app/">
-  <img src="https://img.shields.io/badge/AI_Discover-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/AI_DISCOVER-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="https://sanskarsolanki.in">
-  <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;AI%2FML+Enthusiast;Building+Real+World+Applications;Always+Learning.+Always+Building." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI%2FML+Enthusiast;Building+Real+World+Applications;Always+Learning.+Always+Building." />
 
 </div>
 
@@ -124,6 +122,12 @@ A voice-enabled AI assistant exploring multimodal interaction and desktop automa
 
 <div align="center">
 
+### 237 CONTRIBUTIONS IN THE LAST YEAR
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sanskar9081&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+<br/><br/>
+
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sanskar9081&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanskar9081&layout=compact&theme=tokyonight&hide_border=true" />
@@ -151,10 +155,11 @@ A voice-enabled AI assistant exploring multimodal interaction and desktop automa
 <div align="center">
 
 <a href="https://github.com/Sanskar9081">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW_ME-181717?style=for-the-badge&logo=github" />
 </a>
+
 <a href="https://sanskarsolanki.in">
-<img src="https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-VISIT_WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <br/><br/>
