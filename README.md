@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 # SANSKAR SOLANKI
 
@@ -14,17 +15,10 @@ Building intelligent applications and modern digital experiences.
 <a href="https://ai-discover-nu.vercel.app/">
   <img src="https://img.shields.io/badge/AI_Discover-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
-<a href="https://sanskarsolanki.in">
-  <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
 
 <br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;AI%2FML+Enthusiast;Building+Real+World+Applications;Turning+Ideas+Into+Software" />
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Sanskar9081&style=flat-square&color=2563EB&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -67,7 +61,7 @@ I enjoy transforming ideas into practical applications by combining modern front
 ### AI/ML, Cloud & Developer Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pandas,docker,gcp,git,github,postman,vscode" />
+  <img src="https://skillicons.dev/icons?i=docker,gcp,git,github,postman,vscode" />
 </p>
 
 ### Computer Science Fundamentals
@@ -84,7 +78,7 @@ I enjoy transforming ideas into practical applications by combining modern front
 
 <h3>AI Discover</h3>
 
-An AI tool discovery and comparison platform designed to help users explore and discover AI-powered tools.
+An AI tool discovery and comparison platform designed to help users explore AI-powered tools.
 
 **Tech Stack**
 
@@ -127,11 +121,11 @@ A voice-enabled AI assistant exploring multimodal interaction and desktop automa
 
 <div align="center">
 
-### 237 CONTRIBUTIONS IN THE LAST YEAR
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sanskar9081&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
+
+---
 
 ## GITHUB STATISTICS
 
@@ -140,10 +134,6 @@ A voice-enabled AI assistant exploring multimodal interaction and desktop automa
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sanskar9081&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanskar9081&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Sanskar9081&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -167,15 +157,13 @@ A voice-enabled AI assistant exploring multimodal interaction and desktop automa
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://sanskarsolanki.in">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<a href="https://ai-discover-nu.vercel.app/">
+  <img src="https://img.shields.io/badge/AI_Discover-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 <br/><br/>
 
 Open to collaboration, software development opportunities and meaningful projects.
-
-<br/>
 
 **BUILDING SOFTWARE · SOLVING PROBLEMS · LEARNING CONTINUOUSLY**
 
